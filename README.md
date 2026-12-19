@@ -4,15 +4,7 @@
 
 **Kim geri takip etmiyor? · Who doesn’t follow you back?**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-18181B?logo=javascript&logoColor=F7DF1E)
-![Browser Console](https://img.shields.io/badge/Browser_Console-805AD5)
-![Read Only](https://img.shields.io/badge/Read_Only-13795B)
-
 [🇹🇷 Türkçe](#turkce) · [🇬🇧 English](#english) · [📄 InstagramFollowTracker.js](./InstagramFollowTracker.js)
-
-<img src="./preview-results.png" width="780" alt="Takip Defteri sonuç ekranı / Results dashboard">
-
-<sub>Örnek hesaplarla hazırlanmış önizleme · Preview with sample accounts</sub>
 
 </div>
 
@@ -91,12 +83,3 @@ If the follower list is incomplete or the profile counts change during a scan, t
 The script uses your active Instagram session to send read-only requests to Instagram. It never asks for your password or follows or unfollows anyone. The comparison runs in your browser. Any CSV you download stays on your device.
 
 This independent project is unaffiliated with Instagram or Meta. Instagram’s internal interfaces may change. Automated requests may be restricted under [Instagram’s Terms of Use](https://help.instagram.com/581066165581870). If you receive **HTTP 429**, stop scanning and avoid repeated retries.
-
----
-
-<div align="center">
-
-<img src="./preview-start.png" width="64%" alt="Başlangıç ekranı / Start screen">
-<img src="./preview-mobile.png" width="29%" alt="Dar ekran görünümü / Narrow layout">
-
-</div>
